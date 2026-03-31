@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chrome + fcitx Wayland Input Method Fix"
+  short_description: "Diagnose and fix Chinese input method (fcitx4/Sogou Pinyin) not working in Chrome on Ubuntu Wayland"
+  default_prompt: "Diagnose and fix Chinese input method issues in Google Chrome on Ubuntu Wayland with fcitx4. Covers GTK4 incompatibility, chrome-flags.conf misconception, and .desktop file override fix."
